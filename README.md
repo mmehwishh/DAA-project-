@@ -95,4 +95,10 @@ Step-by-step integer multiplication algorithm
 
 Performance Analysis (execution time measurement)
 
+## 💻 Author
+**Arwa Abbas** 
+**Mehwish Zehra** 
+**Areeza** 
+
+
 
