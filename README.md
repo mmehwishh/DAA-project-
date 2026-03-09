@@ -80,13 +80,6 @@ Closest Pair Visualization
 
 Integer Multiplication Steps & Chart
 
-📂 Project Structure
-├── backend/
-│   ├── closest_pair.py
-│   └── integer_mult.py
-├── main.py
-├── requirements.txt
-└── README.md
 
 🔹 Key Concepts Demonstrated
 
